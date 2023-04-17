@@ -40,7 +40,8 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
-| March - 2022 | Data Feminism | Catherine D'Ignazio and Lauren F. Klein | Olivia | <img=src"" height="200" /> |
+| April - 2022 | The Ethical Algorithm: The Science of Socially Aware Algorithm Design | Michael Kearns and Aaron Roth | Kirsten | <img src="" height="200" /> |
+| March - 2022 | Data Feminism | Catherine D'Ignazio and Lauren F. Klein | Olivia | <img=src"https://i.postimg.cc/QtXm96bC/IMG-2023-04-17-20-19-44-326.jpg" height="200" /> |
 | February - 2022 | Addiction by Design: Machine Gambling in Las Vegas | Natasha Dow Schüll | Anisha | <img src="https://i.postimg.cc/Y0r60htW/IMG-2023-04-17-20-15-35-401.jpg" height="200" /> |
 | November - 2021 | The Great Firewall of China | James Griffiths | Alicia | <img src="https://i.postimg.cc/QCp28KYr/IMG-2023-04-17-20-09-54-827.jpg" height="200" /> |
 | October - 2021 | Artificial Intelligence: A Guide for Thinking Humans | Melanie Mitchell | Olivia | <img src="https://i.postimg.cc/NfJCvxpw/IMG-2023-04-17-18-42-43-359.jpg" height="200" /> |

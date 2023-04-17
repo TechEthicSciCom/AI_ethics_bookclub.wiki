@@ -1,15 +1,15 @@
 Welcome to the [Artificial Intelligence Collaborative Network](https://www.collaborativenetwork.ai/) AI Ethics Book Club.
 
-We are a group of statisticians, lawyers, data scientists, sociologists, programmers, tech workers, policy workers and others. We meet online on the third Monday of each month at from 6pm to 7:30pm [Adelaide](https://time.is/Adelaide), South Australia time to discuss a book that investigates the intersections of: data, justice, statistics, politics, artificial intelligence and ethics.
+We are a group of statisticians, lawyers, data scientists, sociologists, programmers, tech workers, policy workers and others. We meet online on the third Monday of each month to discuss a book that investigates the intersections of: data, justice, statistics, politics, artificial intelligence and ethics.
 
 Read [below](#Reading-list) to see the books we've read, are reading and will read. We also have a [list](#Future-reading-list) (that grows faster than we can get through it) of books that we'd like to read in the future. 
 
 If you'd like to join, feel free to contact one of [these](#contact) club members for more information or join the [AICN](https://www.collaborativenetwork.ai/contact) Slack Workspace yourself and find your way to the #ethics-bookclub channel. Its important to register through the channel because we have a [code of conduct](https://www.collaborativenetwork.ai/code-of-conduct) that we hold ourselves accountable to.
 
 # Book Club Meeting Details
-We meet every 3rd Monday of each month except December, January & April at 6-7.30pm Adelaide time. 
+We meet every 3rd Monday of each month at 6-7.30pm [Adelaide](https://time.is/Adelaide) time, except December, January & April. 
 
-Join the jitsi link online: https://meet.jit.si/aicnaiethicsbookclub
+Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 [Click here to join the AICN AI Ethics Book Club’s Slack Channel](https://aicollaborative.slack.com/join/shared_invite/zt-54fjtoed-ZZPmXs3BZjpkoF3uo9fjmQ)
 
@@ -86,7 +86,7 @@ Join the jitsi link online: https://meet.jit.si/aicnaiethicsbookclub
 
 [↩ Return to book club home](#)
 
-# Future reading list
+## Future reading list
 
 | Book          | Author      | Suggested By  |
 | ------------- |-------------| --------------|

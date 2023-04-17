@@ -40,6 +40,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| September - 2022 | Why the Future is Workless | Tim Dunlop | Olivia | <img src="https://i.postimg.cc/4yQt5RQV/IMG-2023-04-17-20-45-10-514.jpg" height="200" /> |
 | August - 2022 | Alone Together | Sherry Turkle | Kirsten | <img src="https://i.postimg.cc/N0DkR6L0/IMG-2023-04-17-20-40-29-347.jpg" height="200" /> |
 | July - 2022 | Re-engineering Humanity | Brett Frischmann and Evan Selinger | Anisha | <img src="https://i.postimg.cc/65KxQwsf/IMG-2023-04-17-20-37-13-362.jpg" height="200" /> |
 | June - 2022 | The Ethical Algorithm: The Science of Socially Aware Algorithm Design | Michael Kearns and Aaron Roth | Kirsten W | <img src="https://i.postimg.cc/fRzg0RRD/IMG-2023-04-17-20-26-25-062.jpg" height="200" /> |

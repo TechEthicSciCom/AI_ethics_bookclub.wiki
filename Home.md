@@ -158,6 +158,6 @@ If you are interested in joining the book club and would like more information f
 | Name          | Contact     |
 | ------------- |-------------|
 | Kirsten Wahlstrom| [Kirsten.Wahlstrom@unisa.edu.au](mailto:Kirsten.Wahlstrom@unisa.edu.au?subject=AI%20Ethics%20Book%20Club)|
-| Owen Churches    | [@owenchurches](https://twitter.com/OwenChurches)|
+| Anisha Fernando    [Anisha.Fernando@unisa.edu.au](mailto:Anisha.Fernando@unisa.edu.au?subject=AI%20Ethics%20Book%20Club)|
 
 [↩ Return to book club home](#)

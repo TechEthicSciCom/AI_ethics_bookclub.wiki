@@ -36,25 +36,12 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 [↩ Return to book club home](#)
 
 ## Previous
-| Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
-| ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| March - 2023    | In AI we trust: power, illusion and control of predictive algorithms | Helga Nowotny   | Kirsten  |
-| February - 2023    | Discussion of golden threads | Book club Discussion   | Anisha  |
-| November - 2022    |  |   |  |
-| October - 2022    |  |   |  |
-| September - 2022    |  |   |  |
-| August - 2022    |  |   |  |
-| July - 2022    |  |   |  |
-| June - 2022    |  |   |  |
-| May - 2022    |  |   |  |
-| April - 2022    |  |   |  |
-| March - 2022    |  |   |  |
-| February - 2022    |  |   |  |
-| November - 2021    | The Great Firewall of China	          | James Griffiths	                     | Alicia    |	
-| October - 2021     | [[Artificial Intelligence: A Guide for Thinking Humans]] | Melanie Mitchell               | Olivia    |
+
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| March - 2022 | Data Feminism | Catherine D'Ignazio and Lauren F. Klein | Olivia | <img=src"" height="200" /> |
+| February - 2022 | Addiction by Design: Machine Gambling in Las Vegas | Natasha Dow Schüll | Anisha | <img src="https://i.postimg.cc/Y0r60htW/IMG-2023-04-17-20-15-35-401.jpg" height="200" /> |
 | November - 2021 | The Great Firewall of China | James Griffiths | Alicia | <img src="https://i.postimg.cc/QCp28KYr/IMG-2023-04-17-20-09-54-827.jpg" height="200" /> |
 | October - 2021 | Artificial Intelligence: A Guide for Thinking Humans | Melanie Mitchell | Olivia | <img src="https://i.postimg.cc/NfJCvxpw/IMG-2023-04-17-18-42-43-359.jpg" height="200" /> |
 | September - 2021   | [[Atlas of AI]]                           | Kate Crawford                            | Barbara   | <img src="https://pbs.twimg.com/media/E_tiX5DVEAQLfEm?format=jpg&name=900x900" height="200" /> |

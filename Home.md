@@ -40,6 +40,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| February - 2022 | We talked about the golden threads we'd seen in our readings | Anisha | <img src="https://static.wixstatic.com/media/b7a18d_1fb1b90ce0104015956a768f860bee81~mv2_d_4608_3072_s_4_2.jpg/v1/fill/w_996,h_664,al_c,q_85,usm_0.66_1.00_0.01/b7a18d_1fb1b90ce0104015956a768f860bee81~mv2_d_4608_3072_s_4_2.jpg" height="200" /> |
 | November - 2022 | Conscientious AI | Katleen Gabriels | Kirsten W | <img src="https://media.s-bol.com/j8NJrxVnpDjY/550x831.jpg" height="200" /> |
 | October - 2022 | How to Destroy Surveillance Capitalism | Cory Doctorow | Kristen O | <img src="https://i.postimg.cc/hGvkRSJ4/IMG-2023-04-17-20-48-36-422.jpg" height="200" /> |
 | September - 2022 | Why the Future is Workless | Tim Dunlop | Olivia | <img src="https://i.postimg.cc/4yQt5RQV/IMG-2023-04-17-20-45-10-514.jpg" height="200" /> |

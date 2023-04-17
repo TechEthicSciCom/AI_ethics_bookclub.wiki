@@ -55,7 +55,8 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
-| October - 2021 | [[Artificial Intelligence: A Guide for Thinking Humans]] | Melanie Mitchell | Olivia | <img src="https://i.postimg.cc/NfJCvxpw/IMG-2023-04-17-18-42-43-359.jpg" height="200" /> |
+| November - 2021 | The Great Firewall of China | James Griffiths | Alicia | <img src="https://i.postimg.cc/QCp28KYr/IMG-2023-04-17-20-09-54-827.jpg" height="200" /> |
+| October - 2021 | Artificial Intelligence: A Guide for Thinking Humans | Melanie Mitchell | Olivia | <img src="https://i.postimg.cc/NfJCvxpw/IMG-2023-04-17-18-42-43-359.jpg" height="200" /> |
 | September - 2021   | [[Atlas of AI]]                           | Kate Crawford                            | Barbara   | <img src="https://pbs.twimg.com/media/E_tiX5DVEAQLfEm?format=jpg&name=900x900" height="200" /> |
 | August - 2011      | [[Human Compatible]]                       | Stuart Russell                           | Laura     | <img src="https://pbs.twimg.com/media/E86HBG6VEAArrOw?format=jpg&name=900x900" height="200" /> |
 | July - 2021        | [[If...Then Algorithmic Power and Politics]]   | Taina Bucher                             | Kirsten   | <img src="https://pbs.twimg.com/media/E6pRUvHVUAEVjCw?format=jpg&name=900x900" height="200" />|

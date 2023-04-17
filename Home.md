@@ -40,9 +40,10 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| November - 2022 | Conscientious AI | Katleen Gabriels | Kirsten W | <img src="https://media.s-bol.com/j8NJrxVnpDjY/550x831.jpg" height="200" /> |
 | October - 2022 | How to Destroy Surveillance Capitalism | Cory Doctorow | Kristen O | <img src="https://i.postimg.cc/hGvkRSJ4/IMG-2023-04-17-20-48-36-422.jpg" height="200" /> |
 | September - 2022 | Why the Future is Workless | Tim Dunlop | Olivia | <img src="https://i.postimg.cc/4yQt5RQV/IMG-2023-04-17-20-45-10-514.jpg" height="200" /> |
-| August - 2022 | Alone Together | Sherry Turkle | Kirsten | <img src="https://i.postimg.cc/N0DkR6L0/IMG-2023-04-17-20-40-29-347.jpg" height="200" /> |
+| August - 2022 | Alone Together | Sherry Turkle | Kirsten W | <img src="https://i.postimg.cc/N0DkR6L0/IMG-2023-04-17-20-40-29-347.jpg" height="200" /> |
 | July - 2022 | Re-engineering Humanity | Brett Frischmann and Evan Selinger | Anisha | <img src="https://i.postimg.cc/65KxQwsf/IMG-2023-04-17-20-37-13-362.jpg" height="200" /> |
 | June - 2022 | The Ethical Algorithm: The Science of Socially Aware Algorithm Design | Michael Kearns and Aaron Roth | Kirsten W | <img src="https://i.postimg.cc/fRzg0RRD/IMG-2023-04-17-20-26-25-062.jpg" height="200" /> |
 | May - 2022 | All the Ghosts in the Machine | Elaine Kasket | Kristen O | <img src="https://i.postimg.cc/cL5yxnMV/IMG-2023-04-17-20-30-14-103.jpg" height="200" /> | 

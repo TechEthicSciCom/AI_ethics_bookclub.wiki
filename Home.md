@@ -40,6 +40,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+|July - 2022 | Re-engineering Humanity | Brett Frischmann and Evan Selinger | Anisha | <img src="https://i.postimg.cc/65KxQwsf/IMG-2023-04-17-20-37-13-362.jpg" height="200" /> |
 | June - 2022 | The Ethical Algorithm: The Science of Socially Aware Algorithm Design | Michael Kearns and Aaron Roth | Kirsten W | <img src="https://i.postimg.cc/fRzg0RRD/IMG-2023-04-17-20-26-25-062.jpg" height="200" /> |
 | May - 2022 | All the Ghosts in the Machine | Elaine Kasket | Kristen O | <img src="https://i.postimg.cc/cL5yxnMV/IMG-2023-04-17-20-30-14-103.jpg" height="200" /> | 
 | April - 2022 | Re-scheduled to June due to a public holiday, yay! No wait, boo! ||||

@@ -42,7 +42,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
 | June - 2022 | The Ethical Algorithm: The Science of Socially Aware Algorithm Design | Michael Kearns and Aaron Roth | Kirsten W | <img src="https://i.postimg.cc/fRzg0RRD/IMG-2023-04-17-20-26-25-062.jpg" height="200" /> |
 | May - 2022 | All the Ghosts in the Machine | Elaine Kasket | Kristen O | <img src="https://i.postimg.cc/cL5yxnMV/IMG-2023-04-17-20-30-14-103.jpg" height="200" /> | 
-| April - 2022 | Re-scheduled to June due to the public holidays ||||
+| April - 2022 | Re-scheduled to June due to a public holiday, yay! No wait, boo! ||||
 | March - 2022 | Data Feminism | Catherine D'Ignazio and Lauren F. Klein | Olivia | <img src="https://i.postimg.cc/QtXm96bC/IMG-2023-04-17-20-19-44-326.jpg" height="200" /> |
 | February - 2022 | Addiction by Design: Machine Gambling in Las Vegas | Natasha Dow Schüll | Anisha | <img src="https://i.postimg.cc/Y0r60htW/IMG-2023-04-17-20-15-35-401.jpg" height="200" /> |
 | November - 2021 | The Great Firewall of China | James Griffiths | Alicia | <img src="https://i.postimg.cc/QCp28KYr/IMG-2023-04-17-20-09-54-827.jpg" height="200" /> |

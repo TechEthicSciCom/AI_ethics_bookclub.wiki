@@ -39,7 +39,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
-| May - 2023 | The Data Gaze: Capitalism, Power and Perception | David Beer | Kristen O | |
+| May - 2023 | The Data Gaze: Capitalism, Power and Perception | David Beer | Kristen O | <img src="https://i.postimg.cc/906RWKVM/IMG-2023-05-15-17-49-15-799.jpg" height="200" />|
 | April - 2023 | Public holiday hiatus masquerading as a mass-edit and general tidy up | | | |
 | March - 2023 | In AI we trust: power, illusion and control of predictive algorithms | Helga Nowotny | Kirsten W | <img src="https://i.postimg.cc/yxQWf12q/IMG-2023-04-17-20-59-45-855-2.jpg" height="200" /> | 
 | February - 2023 | We talked about the golden threads we'd seen in our readings |  | Anisha | <img src="https://static.wixstatic.com/media/b7a18d_1fb1b90ce0104015956a768f860bee81~mv2_d_4608_3072_s_4_2.jpg/v1/fill/w_996,h_664,al_c,q_85,usm_0.66_1.00_0.01/b7a18d_1fb1b90ce0104015956a768f860bee81~mv2_d_4608_3072_s_4_2.jpg" height="200" /> |

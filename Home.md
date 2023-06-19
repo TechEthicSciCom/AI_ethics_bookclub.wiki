@@ -25,7 +25,6 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| June 2023   | Computer Power and Human Reason		          | Joseph Weizenbaum  | Alex |	
 | July 2023   | I, Robot | Alex Proyas | Film - Book club Discussion |	
 | August 2023   | Privacy is Power: Why and How You Should Take Back Control of Your Data  | Carissa Veliz | Anisha |	
 | September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | ? |	
@@ -39,6 +38,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| June - 2023   | Computer Power and Human Reason | Joseph Weizenbaum  | Alex | <img src="https://i.postimg.cc/qMyymcJt/IMG-2023-06-19-17-51-21-475.jpg" height="200"/>|	
 | May - 2023 | The Data Gaze: Capitalism, Power and Perception | David Beer | Kristen O | <img src="https://i.postimg.cc/906RWKVM/IMG-2023-05-15-17-49-15-799.jpg" height="200" />|
 | April - 2023 | Public holiday hiatus masquerading as a mass-edit and general tidy up | | | |
 | March - 2023 | In AI we trust: power, illusion and control of predictive algorithms | Helga Nowotny | Kirsten W | <img src="https://i.postimg.cc/yxQWf12q/IMG-2023-04-17-20-59-45-855-2.jpg" height="200" /> | 

@@ -25,7 +25,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| July 2023   | I, Robot | Alex Proyas | Film - Book club Discussion |	
+| July 2023   | I, Robot | Alex Proyas | Kirsten W |	
 | August 2023   | Privacy is Power: Why and How You Should Take Back Control of Your Data  | Carissa Veliz | Anisha |	
 | September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | ? |	
 | October 2023   | Privacy in Context | Helen Nissenbaum | Kirsten |	

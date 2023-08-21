@@ -27,7 +27,13 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|	
 | September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | ? |	
 | October 2023   | Privacy in Context | Helen Nissenbaum | Kirsten |	
-| November 2023   | Machines Behaving Badly: The Morality of AI  | Toby Walsh | Anisha |	
+| November 2023   | Machines Behaving Badly: The Morality of AI  | Toby Walsh | Anisha |
+| February 2024 | The Digital Republic | Jamie Susskind | Kirsten |
+| March 2024 | A Hacker’s Mind: How the Powerful Bend Society’s Rules, and How to Bend them Back | Bruce Schneier | |
+| April 2024 | Annual tidy-up | | |
+| May 2024 | Human Hacking: Win Friends, Influence People, and Leave Them Better Off for Having Met You | Christopher Hadnagy & Seth Schulman |  |
+| June 2024 | The Shame Machine | Cathy O'Neill | | 
+	
 
 [↩ Return to book club home](#)
 

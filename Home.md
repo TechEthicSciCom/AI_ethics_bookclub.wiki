@@ -24,8 +24,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 # Reading list
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
-| ----------------  |--------------------------------------------|------------------------------------------|-----------|
-| August 2023   | Privacy is Power: Why and How You Should Take Back Control of Your Data  | Carissa Veliz | Anisha |	
+| ----------------  |--------------------------------------------|------------------------------------------|-----------|	
 | September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | ? |	
 | October 2023   | Privacy in Context | Helen Nissenbaum | Kirsten |	
 | November 2023   | Machines Behaving Badly: The Morality of AI  | Toby Walsh | Anisha |	
@@ -37,6 +36,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| August 2023   | Privacy is Power: Why and How You Should Take Back Control of Your Data | Carissa Veliz | Anisha | |
 | July 2023   | I, Robot | Alex Proyas | Kirsten W | <img src="https://image.tmdb.org/t/p/original/hr9bfRXIHxJ6Qcsw6u6jNnBzVfh.jpg" height="200"/>|
 | June - 2023   | Computer Power and Human Reason | Joseph Weizenbaum  | Alex | <img src="https://i.postimg.cc/qMyymcJt/IMG-2023-06-19-17-51-21-475.jpg" height="200" />|	
 | May - 2023 | The Data Gaze: Capitalism, Power and Perception | David Beer | Kristen O | <img src="https://i.postimg.cc/906RWKVM/IMG-2023-05-15-17-49-15-799.jpg" height="200" />|

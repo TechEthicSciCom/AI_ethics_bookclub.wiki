@@ -33,7 +33,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 | April 2024 | Annual tidy up | | |
 | May 2024 | Human Hacking: Win Friends, Influence People, and Leave Them Better Off for Having Met You | Christopher Hadnagy & Seth Schulman |  |
 | June 2024 | The Shame Machine | Cathy O'Neill | | 
-| June 2024 | Golden threads discussions | Us | Us | 	
+| June 2024 | Golden threads discussion | Us | Us | 	
 
 [↩ Return to book club home](#)
 

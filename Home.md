@@ -30,10 +30,10 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 | November 2023   | Machines Behaving Badly: The Morality of AI  | Toby Walsh | Anisha |
 | February 2024 | The Digital Republic | Jamie Susskind | Kirsten |
 | March 2024 | A Hacker’s Mind: How the Powerful Bend Society’s Rules, and How to Bend them Back | Bruce Schneier | |
-| April 2024 | Annual tidy-up | | |
+| April 2024 | Annual tidy up | | |
 | May 2024 | Human Hacking: Win Friends, Influence People, and Leave Them Better Off for Having Met You | Christopher Hadnagy & Seth Schulman |  |
 | June 2024 | The Shame Machine | Cathy O'Neill | | 
-	
+| June 2024 | Golden threads discussions | Us | Us | 	
 
 [↩ Return to book club home](#)
 

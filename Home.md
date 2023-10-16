@@ -41,6 +41,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| October 2023   | Privacy in Context	          | Helen Nissenbaum | Kirsten | <img src="https://i.postimg.cc/bJzTzctt/IMG-2023-10-16-19-33-45-092.jpg" height="200"/> |
 | September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | Kathryn | <img src="https://i.postimg.cc/dVBCxSvc/IMG-2023-09-18-19-13-23-230.jpg" height="200"/> |
 | August 2023   | Privacy is Power: Why and How You Should Take Back Control of Your Data | Carissa Veliz | Anisha | <img src="https://i.postimg.cc/G3YYqm9z/IMG-2023-08-21-19-48-47-435.jpg" height="200"/> |
 | July 2023   | I, Robot | Alex Proyas | Kirsten W | <img src="https://image.tmdb.org/t/p/original/hr9bfRXIHxJ6Qcsw6u6jNnBzVfh.jpg" height="200"/>|

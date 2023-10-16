@@ -25,7 +25,6 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|	
-| October 2023   | Privacy in Context | Helen Nissenbaum | Kirsten |	
 | November 2023   | Machines Behaving Badly: The Morality of AI  | Toby Walsh | Anisha |
 | February 2024 | The Digital Republic | Jamie Susskind | Kirsten |
 | March 2024 | A Hacker’s Mind: How the Powerful Bend Society’s Rules, and How to Bend them Back | Bruce Schneier | |

@@ -25,7 +25,6 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 ## Upcoming
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator |
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|	
-| November 2023   | Machines Behaving Badly: The Morality of AI  | Toby Walsh | Anisha |
 | February 2024 | The Digital Republic | Jamie Susskind | Kirsten |
 | March 2024 | A Hacker’s Mind: How the Powerful Bend Society’s Rules, and How to Bend them Back | Bruce Schneier | |
 | April 2024 | Annual tidy up | | |
@@ -40,6 +39,7 @@ Join the online discussion on jitsi: https://meet.jit.si/aicnaiethicsbookclub
 
 | Month - Year      | Book (click for additional resources)      | Author                                   | Moderator | Post-it Note Art|    
 | ----------------  |--------------------------------------------|------------------------------------------|-----------|-----------------| 
+| November 2023   | Machines Behaving Badly: The Morality of AI  | Toby Walsh | Anisha | <img src="https://i.postimg.cc/zvcskn9s/IMG-2023-11-20-18-52-36-987.jpg" height="200"/> |
 | October 2023   | Privacy in Context	          | Helen Nissenbaum | Kirsten | <img src="https://i.postimg.cc/bJzTzctt/IMG-2023-10-16-19-33-45-092.jpg" height="200"/> |
 | September 2023   | Turned On: Science, Sex and Robots	          | Kate Devlin | Kathryn | <img src="https://i.postimg.cc/dVBCxSvc/IMG-2023-09-18-19-13-23-230.jpg" height="200"/> |
 | August 2023   | Privacy is Power: Why and How You Should Take Back Control of Your Data | Carissa Veliz | Anisha | <img src="https://i.postimg.cc/G3YYqm9z/IMG-2023-08-21-19-48-47-435.jpg" height="200"/> |
